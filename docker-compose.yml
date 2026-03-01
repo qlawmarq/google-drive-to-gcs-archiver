@@ -1,0 +1,16 @@
+services:
+  infra:
+    build:
+      context: .
+      args:
+        TERRAFORM_VERSION: "1.14.5"
+    volumes:
+      - .:/workspace
+      - gcloud-config:/root/.config/gcloud
+    working_dir: /workspace
+    env_file:
+      - path: .env
+        required: false
+
+volumes:
+  gcloud-config:

@@ -1,0 +1,60 @@
+# Virtual environments
+venv
+venv_linux
+.venv
+env
+ENV
+
+# Python cache
+__pycache__
+*.py[cod]
+**/*.pyc
+*$py.class
+*.so
+
+# Testing
+.pytest_cache
+.coverage
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover
+.hypothesis/
+
+
+# Tools
+.ruff_cache
+.mypy_cache
+.DS_Store
+
+# Environment files
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+
+# Logs
+*.log
+
+# Temporary
+tmp/
+
+# Build artifacts
+drive-sync-*.zip
+drive-sync.zip
+
+# Functions build outputs
+functions/vendor/
+functions/.venv/
+functions/requirements.txt
+
+# Terraform generated files
+terraform/.terraform/
+terraform/*.tfstate*
+terraform/crash.log
+terraform/build.auto.tfvars
+terraform/terraform.tfvars
+
+.claude/ 
